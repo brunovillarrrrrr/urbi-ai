@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/black/fotos_interfaz_urbi/stitch_dashboard_arquitectura_anal_ticas/**)",
+      "Read(//home/black/fotos_interfaz_urbi/**)",
+      "Read(//home/black/fotos_interfaz_urbi/stitch_dashboard_arquitectura_anal_ticas/dashboard_empresa:_mapa_y_propiedades/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

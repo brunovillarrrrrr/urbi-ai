@@ -1,0 +1,350 @@
+{
+  "zonas": [
+    {
+      "id": 1,
+      "nombre": "Polanco",
+      "alcaldia": "Miguel Hidalgo",
+      "lat": 19.4326,
+      "lng": -99.1909,
+      "urbi_score": 92,
+      "indicadores": {
+        "plusvalia": 85,
+        "seguridad": 90,
+        "servicios": 95,
+        "conectividad": 88,
+        "calidad_aire": 75,
+        "areas_verdes": 80
+      },
+      "precio_promedio_m2": 65000,
+      "precio_min": 45000,
+      "precio_max": 95000,
+      "crecimiento_anual": 12.5,
+      "poblacion": 85000,
+      "densidad_comercial": "Alta",
+      "transporte_publico": ["Metro", "Metrobús", "RTP"],
+      "destacados": [
+        "Zona exclusiva con alta plusvalía",
+        "Excelente conectividad vial y de transporte",
+        "Amplia oferta de servicios premium"
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Roma Norte",
+      "alcaldia": "Cuauhtémoc",
+      "lat": 19.4180,
+      "lng": -99.1626,
+      "urbi_score": 88,
+      "indicadores": {
+        "plusvalia": 90,
+        "seguridad": 82,
+        "servicios": 92,
+        "conectividad": 90,
+        "calidad_aire": 70,
+        "areas_verdes": 65
+      },
+      "precio_promedio_m2": 45000,
+      "precio_min": 32000,
+      "precio_max": 65000,
+      "crecimiento_anual": 15.2,
+      "poblacion": 48000,
+      "densidad_comercial": "Muy Alta",
+      "transporte_publico": ["Metro", "Metrobús", "Ecobici"],
+      "destacados": [
+        "Mayor crecimiento de plusvalía en los últimos 5 años",
+        "Hub cultural y gastronómico de la ciudad",
+        "Excelente para inversión de corto y mediano plazo"
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Condesa",
+      "alcaldia": "Cuauhtémoc",
+      "lat": 19.4112,
+      "lng": -99.1723,
+      "urbi_score": 87,
+      "indicadores": {
+        "plusvalia": 88,
+        "seguridad": 85,
+        "servicios": 90,
+        "conectividad": 87,
+        "calidad_aire": 72,
+        "areas_verdes": 85
+      },
+      "precio_promedio_m2": 48000,
+      "precio_min": 35000,
+      "precio_max": 70000,
+      "crecimiento_anual": 13.8,
+      "poblacion": 45000,
+      "densidad_comercial": "Alta",
+      "transporte_publico": ["Metro", "Metrobús", "Ecobici"],
+      "destacados": [
+        "Parques icónicos: México y España",
+        "Arquitectura art déco única",
+        "Alta calidad de vida urbana"
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Del Valle",
+      "alcaldia": "Benito Juárez",
+      "lat": 19.3747,
+      "lng": -99.1656,
+      "urbi_score": 86,
+      "indicadores": {
+        "plusvalia": 84,
+        "seguridad": 86,
+        "servicios": 88,
+        "conectividad": 85,
+        "calidad_aire": 68,
+        "areas_verdes": 70
+      },
+      "precio_promedio_m2": 42000,
+      "precio_min": 30000,
+      "precio_max": 60000,
+      "crecimiento_anual": 11.5,
+      "poblacion": 92000,
+      "densidad_comercial": "Alta",
+      "transporte_publico": ["Metro", "Metrobús"],
+      "destacados": [
+        "Equilibrio perfecto entre residencial y comercial",
+        "Buena seguridad y vigilancia vecinal",
+        "Cercana a principales corredores empresariales"
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Santa Fe",
+      "alcaldia": "Cuajimalpa/Álvaro Obregón",
+      "lat": 19.3599,
+      "lng": -99.2599,
+      "urbi_score": 85,
+      "indicadores": {
+        "plusvalia": 82,
+        "seguridad": 88,
+        "servicios": 85,
+        "conectividad": 75,
+        "calidad_aire": 80,
+        "areas_verdes": 78
+      },
+      "precio_promedio_m2": 55000,
+      "precio_min": 40000,
+      "precio_max": 85000,
+      "crecimiento_anual": 10.2,
+      "poblacion": 35000,
+      "densidad_comercial": "Media-Alta",
+      "transporte_publico": ["Metrobús", "Tren Interurbano"],
+      "destacados": [
+        "Centro de negocios corporativo más importante",
+        "Desarrollo urbano planificado",
+        "Excelente infraestructura moderna"
+      ]
+    },
+    {
+      "id": 6,
+      "nombre": "Juárez",
+      "alcaldia": "Cuauhtémoc",
+      "lat": 19.4284,
+      "lng": -99.1626,
+      "urbi_score": 84,
+      "indicadores": {
+        "plusvalia": 82,
+        "seguridad": 81,
+        "servicios": 89,
+        "conectividad": 86,
+        "calidad_aire": 68,
+        "areas_verdes": 60
+      },
+      "precio_promedio_m2": 40000,
+      "precio_min": 28000,
+      "precio_max": 58000,
+      "crecimiento_anual": 12.0,
+      "poblacion": 38000,
+      "densidad_comercial": "Muy Alta",
+      "transporte_publico": ["Metro", "Metrobús", "Ecobici"],
+      "destacados": [
+        "Ubicación céntrica privilegiada",
+        "Transformación urbana en curso",
+        "Alto potencial de revalorización"
+      ]
+    },
+    {
+      "id": 7,
+      "nombre": "Coyoacán",
+      "alcaldia": "Coyoacán",
+      "lat": 19.3467,
+      "lng": -99.1618,
+      "urbi_score": 83,
+      "indicadores": {
+        "plusvalia": 80,
+        "seguridad": 83,
+        "servicios": 87,
+        "conectividad": 82,
+        "calidad_aire": 75,
+        "areas_verdes": 88
+      },
+      "precio_promedio_m2": 38000,
+      "precio_min": 26000,
+      "precio_max": 55000,
+      "crecimiento_anual": 10.8,
+      "poblacion": 620000,
+      "densidad_comercial": "Alta",
+      "transporte_publico": ["Metro", "RTP", "Microbús"],
+      "destacados": [
+        "Patrimonio cultural e histórico",
+        "Ambiente bohemio y familiar",
+        "Excelente calidad de vida"
+      ]
+    },
+    {
+      "id": 8,
+      "nombre": "Narvarte",
+      "alcaldia": "Benito Juárez",
+      "lat": 19.3930,
+      "lng": -99.1513,
+      "urbi_score": 81,
+      "indicadores": {
+        "plusvalia": 78,
+        "seguridad": 80,
+        "servicios": 84,
+        "conectividad": 83,
+        "calidad_aire": 66,
+        "areas_verdes": 62
+      },
+      "precio_promedio_m2": 32000,
+      "precio_min": 22000,
+      "precio_max": 45000,
+      "crecimiento_anual": 9.5,
+      "poblacion": 88000,
+      "densidad_comercial": "Media-Alta",
+      "transporte_publico": ["Metro", "Metrobús"],
+      "destacados": [
+        "Precios accesibles con buen potencial",
+        "Ubicación estratégica céntrica",
+        "Ideal para primera inversión"
+      ]
+    },
+    {
+      "id": 9,
+      "nombre": "Nápoles",
+      "alcaldia": "Benito Juárez",
+      "lat": 19.3895,
+      "lng": -99.1779,
+      "urbi_score": 82,
+      "indicadores": {
+        "plusvalia": 81,
+        "seguridad": 84,
+        "servicios": 86,
+        "conectividad": 84,
+        "calidad_aire": 67,
+        "areas_verdes": 65
+      },
+      "precio_promedio_m2": 38000,
+      "precio_min": 27000,
+      "precio_max": 52000,
+      "crecimiento_anual": 11.2,
+      "poblacion": 42000,
+      "densidad_comercial": "Alta",
+      "transporte_publico": ["Metro", "Metrobús"],
+      "destacados": [
+        "Zona en franca revalorización",
+        "Cercanía a World Trade Center",
+        "Buena conectividad vial"
+      ]
+    },
+    {
+      "id": 10,
+      "nombre": "Anzures",
+      "alcaldia": "Miguel Hidalgo",
+      "lat": 19.4388,
+      "lng": -99.1847,
+      "urbi_score": 84,
+      "indicadores": {
+        "plusvalia": 83,
+        "seguridad": 87,
+        "servicios": 88,
+        "conectividad": 85,
+        "calidad_aire": 72,
+        "areas_verdes": 68
+      },
+      "precio_promedio_m2": 48000,
+      "precio_min": 35000,
+      "precio_max": 68000,
+      "crecimiento_anual": 11.8,
+      "poblacion": 36000,
+      "densidad_comercial": "Media",
+      "transporte_publico": ["Metro", "Metrobús"],
+      "destacados": [
+        "Zona tranquila y segura",
+        "Buena oferta educativa",
+        "Cerca de Polanco pero más accesible"
+      ]
+    },
+    {
+      "id": 11,
+      "nombre": "San Ángel",
+      "alcaldia": "Álvaro Obregón",
+      "lat": 19.3467,
+      "lng": -99.1873,
+      "urbi_score": 86,
+      "indicadores": {
+        "plusvalia": 84,
+        "seguridad": 89,
+        "servicios": 87,
+        "conectividad": 78,
+        "calidad_aire": 82,
+        "areas_verdes": 92
+      },
+      "precio_promedio_m2": 52000,
+      "precio_min": 38000,
+      "precio_max": 78000,
+      "crecimiento_anual": 10.5,
+      "poblacion": 28000,
+      "densidad_comercial": "Baja-Media",
+      "transporte_publico": ["Metrobús", "RTP"],
+      "destacados": [
+        "Zona residencial de alto nivel",
+        "Patrimonio arquitectónico colonial",
+        "Ambiente tranquilo y exclusivo"
+      ]
+    },
+    {
+      "id": 12,
+      "nombre": "Lindavista",
+      "alcaldia": "Gustavo A. Madero",
+      "lat": 19.4858,
+      "lng": -99.1275,
+      "urbi_score": 78,
+      "indicadores": {
+        "plusvalia": 75,
+        "seguridad": 76,
+        "servicios": 82,
+        "conectividad": 85,
+        "calidad_aire": 65,
+        "areas_verdes": 58
+      },
+      "precio_promedio_m2": 28000,
+      "precio_min": 18000,
+      "precio_max": 38000,
+      "crecimiento_anual": 8.5,
+      "poblacion": 95000,
+      "densidad_comercial": "Alta",
+      "transporte_publico": ["Metro", "Metrobús", "RTP"],
+      "destacados": [
+        "Precios muy accesibles",
+        "Excelente conectividad con Metro",
+        "Zona comercial consolidada"
+      ]
+    }
+  ],
+  "metadata": {
+    "ultima_actualizacion": "2025-01-20",
+    "fuentes": [
+      "INEGI - Datos demográficos y económicos",
+      "Datos Abiertos CDMX - Seguridad",
+      "SHF - Precios inmobiliarios",
+      "Análisis propio URBI.AI"
+    ],
+    "notas": "Datos simulados con base en información pública para demostración"
+  }
+}
